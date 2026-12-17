@@ -1,0 +1,30 @@
+# skills-for-public
+
+機密性のない汎用ナレッジや手順を Agent Skills 形式でまとめた公開リポジトリです。
+
+## 構成
+
+```text
+skills-for-public/
+├── README.md
+├── .gitignore
+└── skills/
+    └── x-public-post-reader/
+        └── SKILL.md
+```
+
+## 収録スキル
+
+| スキル名 | 概要 | パス |
+| :--- | :--- | :--- |
+| `x-public-post-reader` | X (Twitter) の公開ポストを API キー・ログイン不要かつ無料で読む 3 段階フォールバック構成（FxTwitter -> vxTwitter -> 公式 oEmbed） | [`skills/x-public-post-reader/SKILL.md`](skills/x-public-post-reader/SKILL.md) |
+
+## 新しいスキルの追加方法
+
+1. `skills/<kebab-case-name>/SKILL.md` を作成します（必要に応じて `scripts/` や `references/` を同梱）。
+2. `SKILL.md` の先頭に YAML フロントマター（`name`, `description`）を記載します。
+3. この `README.md` の「収録スキル」テーブルに追記します。
+
+## 公開ルール
+
+- API キー、認証情報、個人情報、社外秘・非公開 URL は含めないこと。

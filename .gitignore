@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+._*
+
+# Secrets / local config
+.env
+.env.*
+*.pem
+*.key
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+
+# Python / Node caches
+__pycache__/
+*.pyc
+node_modules/
