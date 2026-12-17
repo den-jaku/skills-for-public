@@ -9,6 +9,8 @@ skills-for-public/
 ├── README.md
 ├── .gitignore
 └── skills/
+    ├── windows-pc-safe-optimizer/
+    │   └── SKILL.md
     └── x-public-post-reader/
         └── SKILL.md
 ```
@@ -17,6 +19,7 @@ skills-for-public/
 
 | スキル名 | 概要 | パス |
 | :--- | :--- | :--- |
+| `windows-pc-safe-optimizer` | Windows PC を安全な範囲で総合診断・最適化する2段階ワークフロー（読み取り専用6項目診断 -> 承認 -> バックアップ付き適用 & Before/After 比較） | [`skills/windows-pc-safe-optimizer/SKILL.md`](skills/windows-pc-safe-optimizer/SKILL.md) |
 | `x-public-post-reader` | X (Twitter) の公開ポストを API キー・ログイン不要かつ無料で読む 3 段階フォールバック構成（FxTwitter -> vxTwitter -> 公式 oEmbed） | [`skills/x-public-post-reader/SKILL.md`](skills/x-public-post-reader/SKILL.md) |
 
 ## 新しいスキルの追加方法
